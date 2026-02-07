@@ -183,6 +183,3 @@ Université d'Orléans
 
 ---
 
-## Licence
-
-Projet académique réalisé dans le cadre du cours de Programmation Parallèle de M1 Informatique.
